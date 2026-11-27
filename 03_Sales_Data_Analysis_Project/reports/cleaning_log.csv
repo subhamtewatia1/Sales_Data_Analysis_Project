@@ -1,0 +1,100 @@
+order_id,column,old_value,new_value,reason
+1003,row,duplicate,removed,exact duplicate row
+1004,row,duplicate,removed,exact duplicate row
+1002,row,duplicate,removed,exact duplicate row
+1001,row,duplicate,removed,exact duplicate row
+1004,row,duplicate,removed,repeated order_id (kept first)
+1001,row,duplicate,removed,repeated order_id (kept first)
+1003,row,duplicate,removed,repeated order_id (kept first)
+1023,product,headset pro,Headset Pro,standardised spelling
+1133,product,KEYBOARD,Keyboard,standardised spelling
+1097,product,Monitor ,Monitor,standardised spelling
+1150,product,mouse ,Mouse,standardised spelling
+1113,product,LAPTOP PRO,Laptop Pro,standardised spelling
+1143,product,laptop pro,Laptop Pro,standardised spelling
+1148,region,NORTH,North,standardised spelling
+1109,region,east,East,standardised spelling
+1078,region,west,West,standardised spelling
+1126,region,south ,South,standardised spelling
+1086,region,East ,East,standardised spelling
+1123,region,SOUTH,South,standardised spelling
+1163,region,south ,South,standardised spelling
+1006,region,NORTH,North,standardised spelling
+1103,region, north,North,standardised spelling
+1087,region,SOUTH,South,standardised spelling
+1198,region,  West,West,standardised spelling
+1236,region,  West,West,standardised spelling
+1215,region,east,East,standardised spelling
+1020,region,west,West,standardised spelling
+1177,region, north,North,standardised spelling
+1090,region,East ,East,standardised spelling
+1155,region,,Unknown,missing region
+1067,region,,Unknown,missing region
+1061,region,,Unknown,missing region
+1002,region,,Unknown,missing region
+1085,region,,Unknown,missing region
+1140,region,,Unknown,missing region
+1232,region,,Unknown,missing region
+1194,region,,Unknown,missing region
+1065,region,,Unknown,missing region
+1034,region,,Unknown,missing region
+1204,region,,Unknown,missing region
+1124,region,,Unknown,missing region
+1036,region,,Unknown,missing region
+1209,region,,Unknown,missing region
+1188,customer_name,,Unknown,missing customer name
+1159,customer_name,,Unknown,missing customer name
+1119,customer_name,,Unknown,missing customer name
+1076,customer_name,,Unknown,missing customer name
+1111,customer_name,,Unknown,missing customer name
+1188,customer_id,,Unknown,normalised customer id
+1025,customer_id,15 ,15,normalised customer id
+1159,customer_id,,Unknown,normalised customer id
+1146,customer_id,cust_7,7,normalised customer id
+1161,customer_id,C-12,12,normalised customer id
+1119,customer_id,,Unknown,normalised customer id
+1076,customer_id,,Unknown,normalised customer id
+1111,customer_id,,Unknown,normalised customer id
+1156,quantity,3 units,3,converted text to number
+1190,quantity,two,2,converted text to number
+1095,price,,3500.0,missing price
+1178,price,,500.0,missing price
+1227,price,,1200.0,missing price
+1150,price,12000.0,500.0,price did not match product
+1143,price,12000.0,55000.0,price did not match product
+1172,date,"March 5, 2026",2026-03-05,converted date format
+1202,date,15/04/2026,2026-04-15,converted date format
+1012,row,unusable,removed,date in the future
+1047,row,unusable,removed,invalid date
+1127,row,unusable,removed,date in the future
+1134,row,unusable,removed,missing/invalid quantity
+1171,row,unusable,removed,missing/invalid quantity
+1170,row,unusable,removed,invalid date
+1060,row,unusable,removed,missing/invalid quantity
+1201,row,unusable,removed,date in the future
+1225,row,unusable,removed,invalid date
+1219,row,unusable,removed,missing/invalid quantity
+1001,amount,26400.0,24000.0,recomputed as quantity x price
+1139,amount,,24000.0,recomputed as quantity x price
+1230,amount,twelve hundred,55000.0,recomputed as quantity x price
+1089,amount,,24000.0,recomputed as quantity x price
+1098,amount,,500.0,recomputed as quantity x price
+1082,amount,,1200.0,recomputed as quantity x price
+1032,amount,,1200.0,recomputed as quantity x price
+1033,amount,,500.0,recomputed as quantity x price
+1059,amount,,7000.0,recomputed as quantity x price
+1135,amount,950000,2000.0,recomputed as quantity x price
+1018,amount,-500,2000.0,recomputed as quantity x price
+1040,amount,,55000.0,recomputed as quantity x price
+1174,amount,480000,1200.0,recomputed as quantity x price
+1049,amount,,1200.0,recomputed as quantity x price
+1054,amount,-1200,2000.0,recomputed as quantity x price
+1021,amount,,7000.0,recomputed as quantity x price
+1031,amount,Rs. 900,24000.0,recomputed as quantity x price
+1156,amount,2500.0,1500.0,recomputed as quantity x price
+1150,amount,12000.0,500.0,recomputed as quantity x price
+1145,amount,,2000.0,recomputed as quantity x price
+1035,amount,-3500,500.0,recomputed as quantity x price
+1190,amount,55000.0,110000.0,recomputed as quantity x price
+1057,amount,,2000.0,recomputed as quantity x price
+1143,amount,12000.0,55000.0,recomputed as quantity x price

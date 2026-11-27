@@ -1,0 +1,231 @@
+order_id,date,month,weekday,customer_id,customer_name,product,region,quantity,price,amount
+1138,2026-01-02,2026-01,Friday,24,Simran Kaur,Mouse,North,2,500.0,1000.0
+1209,2026-01-02,2026-01,Friday,5,Vikram Singh,Monitor,Unknown,1,12000.0,12000.0
+1023,2026-01-05,2026-01,Monday,39,Sachin Dubey,Headset Pro,South,2,3500.0,7000.0
+1234,2026-01-05,2026-01,Monday,39,Sachin Dubey,Headset Pro,South,3,3500.0,10500.0
+1105,2026-01-07,2026-01,Wednesday,23,Deepak Mishra,Laptop Pro,West,1,55000.0,55000.0
+1232,2026-01-09,2026-01,Friday,38,Bhavna Shah,Headset Pro,Unknown,2,3500.0,7000.0
+1220,2026-01-10,2026-01,Saturday,30,Shreya Ghosh,Mouse,West,5,500.0,2500.0
+1157,2026-01-11,2026-01,Sunday,11,Rahul Khanna,Laptop Pro,West,1,55000.0,55000.0
+1049,2026-01-12,2026-01,Monday,37,Yash Chopra,Keyboard,North,1,1200.0,1200.0
+1120,2026-01-12,2026-01,Monday,27,Gaurav Tiwari,Monitor,West,2,12000.0,24000.0
+1124,2026-01-12,2026-01,Monday,35,Rajesh Kumar,Keyboard,Unknown,2,1200.0,2400.0
+1061,2026-01-14,2026-01,Wednesday,27,Gaurav Tiwari,Laptop Pro,Unknown,1,55000.0,55000.0
+1193,2026-01-15,2026-01,Thursday,3,Rohan Mehta,Mouse,North,2,500.0,1000.0
+1005,2026-01-16,2026-01,Friday,7,Karan Malhotra,Monitor,East,1,12000.0,12000.0
+1111,2026-01-19,2026-01,Monday,Unknown,Unknown,Mouse,East,3,500.0,1500.0
+1235,2026-01-19,2026-01,Monday,35,Rajesh Kumar,Mouse,East,3,500.0,1500.0
+1095,2026-01-21,2026-01,Wednesday,15,Manish Yadav,Headset Pro,East,3,3500.0,10500.0
+1009,2026-01-23,2026-01,Friday,32,Nisha Arora,Headset Pro,East,3,3500.0,10500.0
+1071,2026-01-23,2026-01,Friday,25,Harsh Vardhan,Headset Pro,West,1,3500.0,3500.0
+1128,2026-01-27,2026-01,Tuesday,8,Sneha Reddy,Mouse,North,2,500.0,1000.0
+1165,2026-01-27,2026-01,Tuesday,14,Isha Bansal,Mouse,West,5,500.0,2500.0
+1003,2026-02-03,2026-02,Tuesday,23,Deepak Mishra,Headset Pro,North,2,3500.0,7000.0
+1063,2026-02-03,2026-02,Tuesday,38,Bhavna Shah,Keyboard,South,2,1200.0,2400.0
+1059,2026-02-04,2026-02,Wednesday,23,Deepak Mishra,Headset Pro,East,2,3500.0,7000.0
+1073,2026-02-04,2026-02,Wednesday,5,Vikram Singh,Headset Pro,East,2,3500.0,7000.0
+1162,2026-02-05,2026-02,Thursday,11,Rahul Khanna,Laptop Pro,North,1,55000.0,55000.0
+1093,2026-02-06,2026-02,Friday,12,Divya Kapoor,Mouse,South,2,500.0,1000.0
+1161,2026-02-06,2026-02,Friday,12,Sachin Dubey,Keyboard,South,2,1200.0,2400.0
+1166,2026-02-06,2026-02,Friday,37,Yash Chopra,Headset Pro,South,2,3500.0,7000.0
+1176,2026-02-08,2026-02,Sunday,12,Divya Kapoor,Headset Pro,East,3,3500.0,10500.0
+1159,2026-02-10,2026-02,Tuesday,Unknown,Unknown,Monitor,North,2,12000.0,24000.0
+1033,2026-02-11,2026-02,Wednesday,24,Simran Kaur,Mouse,West,1,500.0,500.0
+1076,2026-02-11,2026-02,Wednesday,Unknown,Unknown,Mouse,North,2,500.0,1000.0
+1045,2026-02-13,2026-02,Friday,5,Vikram Singh,Laptop Pro,North,1,55000.0,55000.0
+1052,2026-02-13,2026-02,Friday,20,Meera Pillai,Keyboard,South,3,1200.0,3600.0
+1222,2026-02-13,2026-02,Friday,31,Ajay Thakur,Keyboard,South,3,1200.0,3600.0
+1114,2026-02-16,2026-02,Monday,1,Aarav Sharma,Mouse,South,1,500.0,500.0
+1204,2026-02-17,2026-02,Tuesday,36,Komal Sinha,Headset Pro,Unknown,2,3500.0,7000.0
+1227,2026-02-18,2026-02,Wednesday,27,Gaurav Tiwari,Keyboard,South,2,1200.0,2400.0
+1197,2026-02-19,2026-02,Thursday,31,Ajay Thakur,Keyboard,North,2,1200.0,2400.0
+1207,2026-02-19,2026-02,Thursday,35,Rajesh Kumar,Mouse,South,1,500.0,500.0
+1090,2026-02-20,2026-02,Friday,7,Karan Malhotra,Mouse,East,4,500.0,2000.0
+1019,2026-02-21,2026-02,Saturday,13,Amit Patel,Mouse,East,3,500.0,1500.0
+1233,2026-02-21,2026-02,Saturday,22,Ritu Agarwal,Mouse,West,2,500.0,1000.0
+1074,2026-02-23,2026-02,Monday,30,Shreya Ghosh,Headset Pro,North,1,3500.0,3500.0
+1135,2026-02-23,2026-02,Monday,21,Sandeep Chauhan,Mouse,West,4,500.0,2000.0
+1094,2026-02-24,2026-02,Tuesday,34,Payal Sethi,Headset Pro,East,1,3500.0,3500.0
+1158,2026-02-25,2026-02,Wednesday,29,Vivek Pandey,Mouse,West,4,500.0,2000.0
+1130,2026-02-26,2026-02,Thursday,31,Ajay Thakur,Mouse,West,2,500.0,1000.0
+1150,2026-02-28,2026-02,Saturday,8,Sneha Reddy,Mouse,East,1,500.0,500.0
+1031,2026-03-01,2026-03,Sunday,31,Ajay Thakur,Monitor,East,2,12000.0,24000.0
+1032,2026-03-01,2026-03,Sunday,38,Bhavna Shah,Keyboard,North,1,1200.0,1200.0
+1039,2026-03-01,2026-03,Sunday,39,Sachin Dubey,Headset Pro,East,3,3500.0,10500.0
+1067,2026-03-01,2026-03,Sunday,13,Amit Patel,Monitor,Unknown,1,12000.0,12000.0
+1004,2026-03-02,2026-03,Monday,39,Sachin Dubey,Monitor,West,2,12000.0,24000.0
+1006,2026-03-03,2026-03,Tuesday,19,Nikhil Jain,Headset Pro,North,2,3500.0,7000.0
+1151,2026-03-03,2026-03,Tuesday,39,Sachin Dubey,Keyboard,East,2,1200.0,2400.0
+1189,2026-03-03,2026-03,Tuesday,4,Ananya Iyer,Headset Pro,East,1,3500.0,3500.0
+1042,2026-03-04,2026-03,Wednesday,27,Gaurav Tiwari,Headset Pro,West,1,3500.0,3500.0
+1079,2026-03-04,2026-03,Wednesday,5,Vikram Singh,Mouse,North,3,500.0,1500.0
+1238,2026-03-04,2026-03,Wednesday,4,Ananya Iyer,Keyboard,North,2,1200.0,2400.0
+1168,2026-03-05,2026-03,Thursday,37,Yash Chopra,Mouse,South,3,500.0,1500.0
+1172,2026-03-05,2026-03,Thursday,23,Deepak Mishra,Laptop Pro,East,1,55000.0,55000.0
+1203,2026-03-05,2026-03,Thursday,13,Amit Patel,Headset Pro,East,3,3500.0,10500.0
+1083,2026-03-06,2026-03,Friday,18,Tanvi Desai,Headset Pro,East,1,3500.0,3500.0
+1190,2026-03-06,2026-03,Friday,3,Rohan Mehta,Laptop Pro,East,2,55000.0,110000.0
+1199,2026-03-06,2026-03,Friday,36,Komal Sinha,Mouse,West,5,500.0,2500.0
+1016,2026-03-07,2026-03,Saturday,13,Amit Patel,Mouse,East,3,500.0,1500.0
+1213,2026-03-07,2026-03,Saturday,8,Sneha Reddy,Keyboard,North,3,1200.0,3600.0
+1048,2026-03-08,2026-03,Sunday,2,Priya Verma,Mouse,South,2,500.0,1000.0
+1160,2026-03-08,2026-03,Sunday,20,Meera Pillai,Laptop Pro,East,1,55000.0,55000.0
+1215,2026-03-08,2026-03,Sunday,19,Nikhil Jain,Laptop Pro,East,1,55000.0,55000.0
+1028,2026-03-09,2026-03,Monday,34,Payal Sethi,Mouse,West,2,500.0,1000.0
+1152,2026-03-09,2026-03,Monday,31,Ajay Thakur,Keyboard,West,1,1200.0,1200.0
+1183,2026-03-09,2026-03,Monday,9,Arjun Nair,Mouse,West,2,500.0,1000.0
+1212,2026-03-09,2026-03,Monday,39,Sachin Dubey,Mouse,South,5,500.0,2500.0
+1133,2026-03-11,2026-03,Wednesday,1,Aarav Sharma,Keyboard,North,1,1200.0,1200.0
+1148,2026-03-11,2026-03,Wednesday,16,Kavya Menon,Laptop Pro,North,1,55000.0,55000.0
+1014,2026-03-12,2026-03,Thursday,33,Mohit Bhatia,Headset Pro,North,3,3500.0,10500.0
+1099,2026-03-12,2026-03,Thursday,13,Amit Patel,Mouse,East,2,500.0,1000.0
+1024,2026-03-13,2026-03,Friday,38,Bhavna Shah,Monitor,East,1,12000.0,12000.0
+1053,2026-03-13,2026-03,Friday,16,Kavya Menon,Mouse,East,2,500.0,1000.0
+1180,2026-03-13,2026-03,Friday,26,Lakshmi Iyer,Monitor,South,2,12000.0,24000.0
+1184,2026-03-13,2026-03,Friday,32,Nisha Arora,Monitor,West,1,12000.0,12000.0
+1185,2026-03-13,2026-03,Friday,40,Anjali Nambiar,Mouse,North,4,500.0,2000.0
+1195,2026-03-13,2026-03,Friday,33,Mohit Bhatia,Mouse,North,1,500.0,500.0
+1214,2026-03-13,2026-03,Friday,18,Tanvi Desai,Monitor,East,1,12000.0,12000.0
+1092,2026-03-14,2026-03,Saturday,19,Nikhil Jain,Keyboard,North,1,1200.0,1200.0
+1113,2026-03-14,2026-03,Saturday,37,Yash Chopra,Laptop Pro,South,1,55000.0,55000.0
+1002,2026-03-15,2026-03,Sunday,15,Manish Yadav,Monitor,Unknown,1,12000.0,12000.0
+1088,2026-03-15,2026-03,Sunday,39,Sachin Dubey,Mouse,West,2,500.0,1000.0
+1112,2026-03-15,2026-03,Sunday,6,Neha Gupta,Monitor,East,1,12000.0,12000.0
+1086,2026-03-16,2026-03,Monday,14,Isha Bansal,Mouse,East,5,500.0,2500.0
+1125,2026-03-16,2026-03,Monday,32,Nisha Arora,Keyboard,West,2,1200.0,2400.0
+1097,2026-03-17,2026-03,Tuesday,20,Meera Pillai,Monitor,East,2,12000.0,24000.0
+1102,2026-03-19,2026-03,Thursday,23,Deepak Mishra,Monitor,East,2,12000.0,24000.0
+1240,2026-03-19,2026-03,Thursday,38,Bhavna Shah,Mouse,West,2,500.0,1000.0
+1110,2026-03-20,2026-03,Friday,24,Simran Kaur,Monitor,South,2,12000.0,24000.0
+1182,2026-03-20,2026-03,Friday,10,Pooja Joshi,Monitor,East,1,12000.0,12000.0
+1015,2026-03-21,2026-03,Saturday,7,Karan Malhotra,Mouse,East,1,500.0,500.0
+1137,2026-03-21,2026-03,Saturday,3,Rohan Mehta,Monitor,East,2,12000.0,24000.0
+1226,2026-03-21,2026-03,Saturday,35,Rajesh Kumar,Monitor,North,1,12000.0,12000.0
+1041,2026-03-22,2026-03,Sunday,25,Harsh Vardhan,Monitor,West,1,12000.0,12000.0
+1054,2026-03-22,2026-03,Sunday,14,Isha Bansal,Mouse,East,4,500.0,2000.0
+1055,2026-03-22,2026-03,Sunday,26,Lakshmi Iyer,Monitor,South,2,12000.0,24000.0
+1021,2026-03-23,2026-03,Monday,2,Priya Verma,Headset Pro,South,2,3500.0,7000.0
+1122,2026-03-23,2026-03,Monday,13,Amit Patel,Mouse,North,3,500.0,1500.0
+1146,2026-03-23,2026-03,Monday,7,Vivek Pandey,Headset Pro,West,1,3500.0,3500.0
+1025,2026-03-24,2026-03,Tuesday,15,Tanvi Desai,Keyboard,North,2,1200.0,2400.0
+1117,2026-03-24,2026-03,Tuesday,10,Pooja Joshi,Headset Pro,South,2,3500.0,7000.0
+1205,2026-03-24,2026-03,Tuesday,38,Bhavna Shah,Mouse,North,5,500.0,2500.0
+1104,2026-03-25,2026-03,Wednesday,40,Anjali Nambiar,Mouse,South,2,500.0,1000.0
+1116,2026-03-25,2026-03,Wednesday,37,Yash Chopra,Mouse,East,2,500.0,1000.0
+1126,2026-03-25,2026-03,Wednesday,28,Aditi Saxena,Mouse,South,2,500.0,1000.0
+1143,2026-03-25,2026-03,Wednesday,30,Shreya Ghosh,Laptop Pro,West,1,55000.0,55000.0
+1167,2026-03-25,2026-03,Wednesday,3,Rohan Mehta,Headset Pro,South,2,3500.0,7000.0
+1217,2026-03-25,2026-03,Wednesday,9,Arjun Nair,Mouse,East,2,500.0,1000.0
+1013,2026-03-26,2026-03,Thursday,12,Divya Kapoor,Monitor,East,1,12000.0,12000.0
+1029,2026-03-26,2026-03,Thursday,11,Rahul Khanna,Keyboard,West,4,1200.0,4800.0
+1081,2026-03-26,2026-03,Thursday,2,Priya Verma,Keyboard,South,1,1200.0,1200.0
+1106,2026-03-27,2026-03,Friday,2,Priya Verma,Laptop Pro,North,1,55000.0,55000.0
+1141,2026-03-27,2026-03,Friday,4,Ananya Iyer,Mouse,West,1,500.0,500.0
+1208,2026-03-27,2026-03,Friday,25,Harsh Vardhan,Keyboard,North,1,1200.0,1200.0
+1228,2026-03-27,2026-03,Friday,9,Arjun Nair,Headset Pro,North,2,3500.0,7000.0
+1037,2026-03-28,2026-03,Saturday,13,Amit Patel,Mouse,South,3,500.0,1500.0
+1051,2026-03-28,2026-03,Saturday,35,Rajesh Kumar,Monitor,South,2,12000.0,24000.0
+1216,2026-03-28,2026-03,Saturday,14,Isha Bansal,Keyboard,South,3,1200.0,3600.0
+1206,2026-04-01,2026-04,Wednesday,9,Arjun Nair,Mouse,North,3,500.0,1500.0
+1010,2026-04-02,2026-04,Thursday,6,Neha Gupta,Headset Pro,North,2,3500.0,7000.0
+1163,2026-04-03,2026-04,Friday,19,Nikhil Jain,Mouse,South,1,500.0,500.0
+1169,2026-04-03,2026-04,Friday,19,Nikhil Jain,Headset Pro,West,1,3500.0,3500.0
+1239,2026-04-03,2026-04,Friday,2,Priya Verma,Monitor,North,2,12000.0,24000.0
+1174,2026-04-04,2026-04,Saturday,27,Gaurav Tiwari,Keyboard,East,1,1200.0,1200.0
+1001,2026-04-06,2026-04,Monday,4,Ananya Iyer,Monitor,West,2,12000.0,24000.0
+1129,2026-04-07,2026-04,Tuesday,24,Simran Kaur,Mouse,West,4,500.0,2000.0
+1188,2026-04-07,2026-04,Tuesday,Unknown,Unknown,Monitor,East,1,12000.0,12000.0
+1078,2026-04-08,2026-04,Wednesday,26,Lakshmi Iyer,Laptop Pro,West,1,55000.0,55000.0
+1118,2026-04-08,2026-04,Wednesday,32,Nisha Arora,Mouse,West,2,500.0,1000.0
+1119,2026-04-08,2026-04,Wednesday,Unknown,Unknown,Keyboard,West,2,1200.0,2400.0
+1026,2026-04-09,2026-04,Thursday,5,Vikram Singh,Monitor,East,1,12000.0,12000.0
+1132,2026-04-09,2026-04,Thursday,9,Arjun Nair,Monitor,South,2,12000.0,24000.0
+1098,2026-04-11,2026-04,Saturday,8,Sneha Reddy,Mouse,South,1,500.0,500.0
+1136,2026-04-11,2026-04,Saturday,6,Neha Gupta,Mouse,West,5,500.0,2500.0
+1147,2026-04-11,2026-04,Saturday,17,Suresh Rao,Keyboard,East,2,1200.0,2400.0
+1179,2026-04-11,2026-04,Saturday,18,Tanvi Desai,Mouse,West,3,500.0,1500.0
+1080,2026-04-12,2026-04,Sunday,26,Lakshmi Iyer,Mouse,South,1,500.0,500.0
+1173,2026-04-12,2026-04,Sunday,14,Isha Bansal,Keyboard,South,4,1200.0,4800.0
+1123,2026-04-13,2026-04,Monday,9,Arjun Nair,Mouse,South,4,500.0,2000.0
+1046,2026-04-15,2026-04,Wednesday,28,Aditi Saxena,Mouse,South,1,500.0,500.0
+1075,2026-04-15,2026-04,Wednesday,3,Rohan Mehta,Mouse,East,1,500.0,500.0
+1139,2026-04-15,2026-04,Wednesday,16,Kavya Menon,Monitor,East,2,12000.0,24000.0
+1202,2026-04-15,2026-04,Wednesday,31,Ajay Thakur,Headset Pro,West,2,3500.0,7000.0
+1066,2026-04-16,2026-04,Thursday,1,Aarav Sharma,Headset Pro,South,2,3500.0,7000.0
+1082,2026-04-17,2026-04,Friday,29,Vivek Pandey,Keyboard,East,1,1200.0,1200.0
+1069,2026-04-18,2026-04,Saturday,4,Ananya Iyer,Mouse,West,4,500.0,2000.0
+1100,2026-04-20,2026-04,Monday,40,Anjali Nambiar,Mouse,East,3,500.0,1500.0
+1194,2026-04-21,2026-04,Tuesday,33,Mohit Bhatia,Keyboard,Unknown,4,1200.0,4800.0
+1022,2026-04-23,2026-04,Thursday,7,Karan Malhotra,Keyboard,West,1,1200.0,1200.0
+1077,2026-04-25,2026-04,Saturday,23,Deepak Mishra,Laptop Pro,North,1,55000.0,55000.0
+1131,2026-04-26,2026-04,Sunday,40,Anjali Nambiar,Mouse,South,2,500.0,1000.0
+1007,2026-04-27,2026-04,Monday,18,Tanvi Desai,Mouse,West,4,500.0,2000.0
+1200,2026-04-27,2026-04,Monday,12,Divya Kapoor,Monitor,East,1,12000.0,12000.0
+1035,2026-04-28,2026-04,Tuesday,5,Vikram Singh,Mouse,East,1,500.0,500.0
+1036,2026-05-01,2026-05,Friday,29,Vivek Pandey,Headset Pro,Unknown,2,3500.0,7000.0
+1156,2026-05-01,2026-05,Friday,31,Ajay Thakur,Mouse,North,3,500.0,1500.0
+1198,2026-05-02,2026-05,Saturday,16,Kavya Menon,Mouse,West,2,500.0,1000.0
+1196,2026-05-06,2026-05,Wednesday,21,Sandeep Chauhan,Keyboard,West,3,1200.0,3600.0
+1101,2026-05-08,2026-05,Friday,39,Sachin Dubey,Keyboard,West,4,1200.0,4800.0
+1027,2026-05-09,2026-05,Saturday,5,Vikram Singh,Mouse,West,2,500.0,1000.0
+1044,2026-05-09,2026-05,Saturday,13,Amit Patel,Mouse,North,3,500.0,1500.0
+1085,2026-05-11,2026-05,Monday,20,Meera Pillai,Keyboard,Unknown,4,1200.0,4800.0
+1144,2026-05-15,2026-05,Friday,32,Nisha Arora,Keyboard,East,3,1200.0,3600.0
+1145,2026-05-15,2026-05,Friday,4,Ananya Iyer,Mouse,North,4,500.0,2000.0
+1224,2026-05-15,2026-05,Friday,20,Meera Pillai,Monitor,East,1,12000.0,12000.0
+1011,2026-05-17,2026-05,Sunday,26,Lakshmi Iyer,Headset Pro,East,3,3500.0,10500.0
+1050,2026-05-17,2026-05,Sunday,32,Nisha Arora,Monitor,East,2,12000.0,24000.0
+1020,2026-05-19,2026-05,Tuesday,18,Tanvi Desai,Mouse,West,3,500.0,1500.0
+1087,2026-05-20,2026-05,Wednesday,35,Rajesh Kumar,Keyboard,South,3,1200.0,3600.0
+1096,2026-05-20,2026-05,Wednesday,35,Rajesh Kumar,Keyboard,East,4,1200.0,4800.0
+1210,2026-05-20,2026-05,Wednesday,22,Ritu Agarwal,Mouse,West,1,500.0,500.0
+1154,2026-05-21,2026-05,Thursday,25,Harsh Vardhan,Keyboard,East,3,1200.0,3600.0
+1089,2026-05-22,2026-05,Friday,16,Kavya Menon,Monitor,East,2,12000.0,24000.0
+1177,2026-05-22,2026-05,Friday,39,Sachin Dubey,Monitor,North,2,12000.0,24000.0
+1018,2026-05-23,2026-05,Saturday,18,Tanvi Desai,Mouse,North,4,500.0,2000.0
+1070,2026-05-23,2026-05,Saturday,8,Sneha Reddy,Mouse,West,2,500.0,1000.0
+1164,2026-05-23,2026-05,Saturday,30,Shreya Ghosh,Keyboard,South,1,1200.0,1200.0
+1008,2026-05-24,2026-05,Sunday,16,Kavya Menon,Headset Pro,South,3,3500.0,10500.0
+1040,2026-05-24,2026-05,Sunday,1,Aarav Sharma,Laptop Pro,North,1,55000.0,55000.0
+1043,2026-05-24,2026-05,Sunday,33,Mohit Bhatia,Keyboard,North,1,1200.0,1200.0
+1058,2026-05-27,2026-05,Wednesday,38,Bhavna Shah,Monitor,North,2,12000.0,24000.0
+1175,2026-05-27,2026-05,Wednesday,35,Rajesh Kumar,Mouse,North,5,500.0,2500.0
+1181,2026-05-27,2026-05,Wednesday,40,Anjali Nambiar,Mouse,East,3,500.0,1500.0
+1191,2026-05-27,2026-05,Wednesday,17,Suresh Rao,Keyboard,South,4,1200.0,4800.0
+1221,2026-05-27,2026-05,Wednesday,14,Isha Bansal,Keyboard,West,2,1200.0,2400.0
+1072,2026-05-28,2026-05,Thursday,38,Bhavna Shah,Mouse,West,2,500.0,1000.0
+1103,2026-05-28,2026-05,Thursday,30,Shreya Ghosh,Laptop Pro,North,1,55000.0,55000.0
+1211,2026-06-03,2026-06,Wednesday,24,Simran Kaur,Mouse,West,2,500.0,1000.0
+1084,2026-06-04,2026-06,Thursday,37,Yash Chopra,Keyboard,East,3,1200.0,3600.0
+1030,2026-06-05,2026-06,Friday,36,Komal Sinha,Mouse,East,3,500.0,1500.0
+1140,2026-06-05,2026-06,Friday,17,Suresh Rao,Headset Pro,Unknown,1,3500.0,3500.0
+1218,2026-06-06,2026-06,Saturday,24,Simran Kaur,Monitor,East,2,12000.0,24000.0
+1229,2026-06-06,2026-06,Saturday,17,Suresh Rao,Mouse,West,3,500.0,1500.0
+1187,2026-06-07,2026-06,Sunday,27,Gaurav Tiwari,Mouse,North,3,500.0,1500.0
+1142,2026-06-08,2026-06,Monday,8,Sneha Reddy,Keyboard,North,3,1200.0,3600.0
+1192,2026-06-08,2026-06,Monday,6,Neha Gupta,Headset Pro,West,1,3500.0,3500.0
+1186,2026-06-09,2026-06,Tuesday,40,Anjali Nambiar,Mouse,North,1,500.0,500.0
+1017,2026-06-11,2026-06,Thursday,37,Yash Chopra,Keyboard,East,1,1200.0,1200.0
+1064,2026-06-11,2026-06,Thursday,32,Nisha Arora,Keyboard,South,3,1200.0,3600.0
+1155,2026-06-11,2026-06,Thursday,24,Simran Kaur,Mouse,Unknown,1,500.0,500.0
+1065,2026-06-12,2026-06,Friday,5,Vikram Singh,Keyboard,Unknown,4,1200.0,4800.0
+1108,2026-06-13,2026-06,Saturday,1,Aarav Sharma,Mouse,East,5,500.0,2500.0
+1237,2026-06-13,2026-06,Saturday,29,Vivek Pandey,Keyboard,South,3,1200.0,3600.0
+1034,2026-06-14,2026-06,Sunday,21,Sandeep Chauhan,Mouse,Unknown,2,500.0,1000.0
+1038,2026-06-14,2026-06,Sunday,1,Aarav Sharma,Headset Pro,East,2,3500.0,7000.0
+1231,2026-06-14,2026-06,Sunday,39,Sachin Dubey,Keyboard,North,1,1200.0,1200.0
+1178,2026-06-15,2026-06,Monday,16,Kavya Menon,Mouse,East,2,500.0,1000.0
+1153,2026-06-17,2026-06,Wednesday,3,Rohan Mehta,Monitor,North,2,12000.0,24000.0
+1109,2026-06-18,2026-06,Thursday,27,Gaurav Tiwari,Headset Pro,East,3,3500.0,10500.0
+1236,2026-06-18,2026-06,Thursday,6,Neha Gupta,Monitor,West,2,12000.0,24000.0
+1091,2026-06-19,2026-06,Friday,6,Neha Gupta,Laptop Pro,South,1,55000.0,55000.0
+1068,2026-06-20,2026-06,Saturday,12,Divya Kapoor,Monitor,West,2,12000.0,24000.0
+1057,2026-06-21,2026-06,Sunday,6,Neha Gupta,Mouse,West,4,500.0,2000.0
+1107,2026-06-21,2026-06,Sunday,30,Shreya Ghosh,Headset Pro,West,2,3500.0,7000.0
+1121,2026-06-21,2026-06,Sunday,5,Vikram Singh,Keyboard,North,2,1200.0,2400.0
+1149,2026-06-21,2026-06,Sunday,10,Pooja Joshi,Mouse,North,2,500.0,1000.0
+1062,2026-06-23,2026-06,Tuesday,31,Ajay Thakur,Monitor,North,1,12000.0,12000.0
+1223,2026-06-24,2026-06,Wednesday,8,Sneha Reddy,Keyboard,East,4,1200.0,4800.0
+1230,2026-06-25,2026-06,Thursday,26,Lakshmi Iyer,Laptop Pro,South,1,55000.0,55000.0
+1056,2026-06-26,2026-06,Friday,6,Neha Gupta,Headset Pro,East,2,3500.0,7000.0
+1115,2026-06-27,2026-06,Saturday,31,Ajay Thakur,Headset Pro,East,2,3500.0,7000.0
